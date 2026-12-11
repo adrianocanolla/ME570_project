@@ -1,0 +1,108 @@
+{
+ "r": 14,
+ "eta_ft": 133.81459454020126,
+ "sigma_n_ft": 100.0,
+ "n_test": 1200,
+ "n_close": 524,
+ "paired_k6": {
+  "D-optimal MAP vs periodic MAP": {
+   "rmse": {
+    "frac_a_better": 0.63,
+    "median_diff_ft": 11.806089251993413,
+    "ci95_ft": [
+     9.619155818773805,
+     14.01109649440943
+    ]
+   },
+   "hmd": {
+    "frac_a_better": 0.5583333333333333,
+    "median_diff_ft": 12.697526320819861,
+    "ci95_ft": [
+     5.963678359926234,
+     19.148328887649296
+    ]
+   }
+  },
+  "CPA-weighted MAP vs periodic MAP": {
+   "rmse": {
+    "frac_a_better": 0.27166666666666667,
+    "median_diff_ft": -32.94388982220133,
+    "ci95_ft": [
+     -35.14217025034983,
+     -29.640202244760687
+    ]
+   },
+   "hmd": {
+    "frac_a_better": 0.6558333333333334,
+    "median_diff_ft": 28.807759524282563,
+    "ci95_ft": [
+     23.76248088984949,
+     34.981701150233945
+    ]
+   }
+  },
+  "CPA-weighted MAP vs D-optimal MAP": {
+   "rmse": {
+    "frac_a_better": 0.09916666666666667,
+    "median_diff_ft": -48.64225125061411,
+    "ci95_ft": [
+     -51.92859262475254,
+     -45.59997221147206
+    ]
+   },
+   "hmd": {
+    "frac_a_better": 0.6258333333333334,
+    "median_diff_ft": 17.719727323760708,
+    "ci95_ft": [
+     12.59016594376696,
+     22.522736527947472
+    ]
+   }
+  },
+  "periodic MAP vs periodic CV": {
+   "rmse": {
+    "frac_a_better": 0.99,
+    "median_diff_ft": 637.1500186834107,
+    "ci95_ft": [
+     599.9756032243514,
+     695.9126348825176
+    ]
+   },
+   "hmd": {
+    "frac_a_better": 0.9141666666666667,
+    "median_diff_ft": 543.7142883533368,
+    "ci95_ft": [
+     502.0492582043362,
+     596.0364365303515
+    ]
+   }
+  },
+  "periodic MAP vs random LS": {
+   "rmse": {
+    "frac_a_better": 0.9725,
+    "median_diff_ft": 2986.2773889659425,
+    "ci95_ft": [
+     2526.4848510774846,
+     3512.1956995368037
+    ]
+   },
+   "hmd": {
+    "frac_a_better": 0.7666666666666667,
+    "median_diff_ft": 190.25726958053792,
+    "ci95_ft": [
+     156.28081563209867,
+     234.41995870529536
+    ]
+   }
+  }
+ },
+ "sigma_map_over_actual_error": {
+  "noise only (lecture map)": 0.7925519787791603,
+  "posterior, r modes": 0.8241796845758841,
+  "posterior + dropped modes": 1.050153741262348
+ },
+ "monte_carlo_check": {
+  "mean_ratio": 1.0101496857783077,
+  "corr": 0.9920066082714102
+ }
+}
